@@ -1,3 +1,3 @@
-Weekly Meetings:
+Agenda of Weekly Meetings:
 
 [10 of May 2024](https://github.com/dbulahov/workground/wiki/10-of-May-2024)
