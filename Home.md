@@ -5,3 +5,5 @@ Agenda of Weekly Meetings:
 [17 of May 2024](https://github.com/dbulahov/workground/wiki/17-of-May-2024)
 
 [21 of May 2024](https://github.com/dbulahov/workground/wiki/21-of-May-2024)
+
+[31 of May 2024](https://github.com/dbulahov/workground/wiki/31-of-May-2024)
