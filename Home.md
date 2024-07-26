@@ -18,3 +18,5 @@ Agenda of Weekly Meetings:
 [28-of-Jun-2024](https://github.com/dbulahov/workground/wiki/28-of-Jun-2024)
 
 [22-of-July-2024](https://github.com/dbulahov/workground/wiki/22-of-July-2024)
+
+[26-of-July-2024](https://github.com/dbulahov/workground/wiki/26-of-July-2024)
